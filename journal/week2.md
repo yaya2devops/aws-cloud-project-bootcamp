@@ -405,7 +405,7 @@ Navigate to the URL provided [here](https://honeycomb-whoami.glitch.me/) to acce
 
 
 2. **API Key Input:**
-You will be prompted to provide your Honeycomb API key. Copy and paste the provided API key (`Kk4cyhR9ksCxNbrg6zyCyA`) into the designated field.
+You will be prompted to provide your Honeycomb API key. Copy and paste the provided API key (`ROTATED-REDACTED`) into the designated field.
 3. **Submit and Authenticate:**
 Click on the "Submit" button after entering the API key. This will authenticate your access to the Honeycomb platform.
 4. **Understanding the Context:**
