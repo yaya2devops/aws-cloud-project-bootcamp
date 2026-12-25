@@ -29,8 +29,8 @@ gp env AWS_ACCOUNT_ID=""
 export CONNECTION_URL="postgresql://postgres:password@localhost:5432/cruddur"
 gp env CONNECTION_URL="postgresql://postgres:password@localhost:5432/cruddur"
 
-export PRODUCTION_URL="postgresql://root:yayacomputation@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com:5432/cruddur"
-gp env PRODUCTION_URL="postgresql://root:yayacomputation@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com:5432/cruddur"
+export PRODUCTION_URL="postgresql://root:ROTATED-REDACTED@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com:5432/cruddur"
+gp env PRODUCTION_URL="postgresql://root:ROTATED-REDACTED@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com:5432/cruddur"
 
 export DB_SG_RULE_ID=""
 gp env DB_SG_RULE_ID=""
