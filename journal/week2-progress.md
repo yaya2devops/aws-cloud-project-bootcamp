@@ -54,11 +54,11 @@ Come join me and, take a look at the work done thus far below.
 ## A- Set Honeycomb API Env Var
 
 ```sh
-export HONEYCOMB_API_KEY="Kk4cyhQ9zhCxNKg1BzyCyA"
+export HONEYCOMB_API_KEY="ROTATED-REDACTED"
 ```
 
 ```sh
-gp env HONEYCOMB_API_KEY="Kk4cyhQ9zhCxNKg1BzyCyA"
+gp env HONEYCOMB_API_KEY="ROTATED-REDACTED"
 ```
 
 <img src="assets/week2/heyhoney/1 set api key env var.png">
