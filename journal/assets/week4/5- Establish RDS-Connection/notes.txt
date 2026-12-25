@@ -21,7 +21,7 @@ aws rds create-db-instance \
   --engine postgres \
   --engine-version  14.6 \
   --master-username root \
-  --master-user-password NEWSTRONGlets10 \
+  --master-user-password ROTATED-REDACTED \
   --allocated-storage 20 \
   --availability-zone ca-central-1a \
   --backup-retention-period 0 \
@@ -52,12 +52,12 @@ gp env CONNECTION_URL="postgresql://postgres:password@localhost:5432/cruddur" //
 -- prod
 
 
-psql postgresql://root:NEWSTRONGlets10@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com:5432/cruddur
+psql postgresql://root:ROTATED-REDACTED@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com:5432/cruddur
 
-psql postgresql://root:NEWSTRONGlets10@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com:5432/cruddur
+psql postgresql://root:ROTATED-REDACTED@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com:5432/cruddur
 
-gp env PRODUCTION_URL="postgresql://root:NEWSTRONGlets10@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com:5432/cruddur"
-export PRODUCTION_URL="postgresql://root:NEWSTRONGlets10@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com:5432/cruddur"
+gp env PRODUCTION_URL="postgresql://root:ROTATED-REDACTED@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com:5432/cruddur"
+export PRODUCTION_URL="postgresql://root:ROTATED-REDACTED@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com:5432/cruddur"
 
 
 
@@ -68,11 +68,11 @@ NEWSTRONGPWFORTHEFCKINGWIN*1000000
 ---
 new
 
-postgresql://cruddurroot:NEWSTRONGlets10@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com/cruddur
+postgresql://cruddurroot:ROTATED-REDACTED@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com/cruddur
 
-export PROD_CONNECTION_URL="postgresql://root:NEWSTRONGlets10@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com/cruddur"
+export PROD_CONNECTION_URL="postgresql://root:ROTATED-REDACTED@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com/cruddur"
 
-gp env PROD_CONNECTION_URL="postgresql://cruddurroot:NEWSTRONGlets10@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com/cruddur"
+gp env PROD_CONNECTION_URL="postgresql://cruddurroot:ROTATED-REDACTED@cruddur-db-instance.cnhihd0duf8p.ca-central-1.rds.amazonaws.com/cruddur"
 
 ---- before postgre local pic 18
 
